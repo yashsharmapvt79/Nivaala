@@ -1,0 +1,685 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NIVAALA | Made By Mom</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    background: #fff8eb;
+    color: #392018;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+:root {
+    --red: #a92720;
+    --dark: #5f2707;
+    --gold: #e7ad42;
+    --cream: #fff8eb;
+    --light: #f5e5c8;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: var(--cream);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--red);
+    letter-spacing: 2px;
+}
+
+.logo span {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: var(--dark);
+    text-align: center;
+}
+
+.nav-tag {
+    color: var(--red);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 65px 10%;
+    background:
+    linear-gradient(90deg, rgba(39,17,10,.88), rgba(39,17,10,.35)),
+    url("C:\\Users\\Yash\\OneDrive\\Desktop\\Nivaala Website\\Banner.png")
+    center/cover;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+    animation: slideUp 1s ease;
+}
+
+.eyebrow {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(55px, 8vw, 100px);
+    line-height: 1;
+    letter-spacing: 3px;
+}
+
+.hero h2 {
+    font-size: 23px;
+    margin-top: 18px;
+    color: #ffe2a7;
+    font-weight: 500;
+}
+
+.hero p {
+    margin-top: 18px;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 470px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--dark);
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 4px;
+    margin-top: 30px;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.hero-button:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+/* INTRO STRIP */
+
+.strip {
+    background: var(--red);
+    color: white;
+    text-align: center;
+    padding: 17px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+/* MENU */
+
+.menu {
+    padding: 85px 9%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading small {
+    color: var(--red);
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    margin-top: 10px;
+}
+
+.section-heading p {
+    font-size: 13px;
+    color: #8c7667;
+    margin-top: 10px;
+}
+
+.menu-section {
+    margin-bottom: 60px;
+}
+
+.menu-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.menu-title h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: var(--red);
+}
+
+.menu-title .line {
+    height: 1px;
+    flex: 1;
+    background: #dfc69e;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 35px;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 17px 5px;
+    border-bottom: 1px dashed #d8c4a4;
+    transition: .25s;
+}
+
+.menu-item:hover {
+    padding-left: 12px;
+    color: var(--red);
+}
+
+.menu-item h4 {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.price {
+    color: var(--red);
+    font-weight: 800;
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+/* FOOD IMAGE BANNER */
+
+.food-banner {
+    margin: 0 8%;
+    min-height: 340px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px;
+    color: white;
+    background:
+    linear-gradient(rgba(49,20,10,.65),rgba(49,20,10,.65)),
+    url("C:\\Users\\Yash\\OneDrive\\Desktop\\Nivaala Website\\Food Banner 2.png")
+    center/cover;
+    border-radius: 10px;
+}
+
+.food-banner h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 5vw, 58px);
+}
+
+.food-banner p {
+    color: #ffe1a2;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* TIMINGS */
+
+.timing {
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.timing h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 37px;
+}
+
+.timing p {
+    margin-top: 15px;
+    color: #806a58;
+}
+
+.time-box {
+    display: inline-block;
+    background: var(--red);
+    color: white;
+    padding: 16px 35px;
+    border-radius: 5px;
+    margin-top: 25px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.location {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #cfae92;
+}
+/* FOOTER */
+
+footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    font-size: 42px;
+    letter-spacing: 3px;
+}
+
+footer p {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #e9d7c0;
+}
+
+.footer-tagline {
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 25px;
+    color: white;
+}
+
+.copyright {
+    font-size: 10px;
+    margin-top: 35px;
+    opacity: .6;
+}
+
+/* ANIMATION */
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: all .8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+.brand-logo {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.brand-logo img {
+    display: block;
+    width: 88px;
+    height: 88px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.footer-logo {
+    display: block;
+    width: 112px;
+    height: 112px;
+    object-fit: contain;
+    margin: 0 auto 12px;
+}
+/* ULTRA PREMIUM NAVIGATION */
+
+.premium-nav {
+    height: 105px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #063b2d;
+
+    border-bottom: 1px solid rgba(252, 202, 110, 0.35);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    box-shadow: 0 5px 25px rgba(0,0,0,0.12);
+}
+
+/* BRAND LOGO */
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+}
+
+.brand-logo img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    transition: 0.4s ease;
+}
+
+.brand-logo img:hover {
+    transform: scale(1.06);
+}
+
+/* CENTER NAVIGATION */
+
+.nav-center {
+    display: flex;
+    align-items: center;
+    gap: 42px;
+}
+
+.nav-center a {
+    color: #f8edda;
+    text-decoration: none;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+
+    letter-spacing: 2px;
+
+    position: relative;
+    transition: 0.3s;
+}
+
+.nav-center a::after {
+    content: "";
+    position: absolute;
+
+    width: 0;
+    height: 1px;
+
+    left: 0;
+    bottom: -8px;
+
+    background: #e7ad42;
+    transition: 0.3s;
+}
+
+.nav-center a:hover {
+    color: #e7ad42;
+}
+
+.nav-center a:hover::after {
+    width: 100%;
+}
+
+/* GOLD CTA BUTTON */
+
+.nav-cta {
+    padding: 13px 22px;
+
+    border: 1px solid #e7ad42;
+
+    color: #e7ad42;
+    text-decoration: none;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    transition: 0.35s;
+}
+
+.nav-cta span {
+    margin-left: 10px;
+    font-size: 15px;
+}
+
+.nav-cta:hover {
+    background: #e7ad42;
+    color: #063b2d;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 750px) {
+
+    .premium-nav {
+        height: 80px;
+        padding: 0 5%;
+    }
+
+    .brand-logo img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .nav-center {
+        gap: 12px;
+    }
+
+    .nav-center a {
+        font-size: 8px;
+        letter-spacing: 0.5px;
+    }
+
+    .nav-cta {
+        padding: 10px;
+        font-size: 8px;
+        letter-spacing: 0.5px;
+    }
+}
+
+@media(max-width: 480px) {
+
+    .nav-center {
+        display: none;
+    }
+
+    .premium-nav {
+        height: 75px;
+    }
+}
+/* MOBILE */
+
+@media(max-width:650px) {
+    nav { padding: 18px 5%; }
+    .logo { font-size: 25px; }
+    .hero {
+        min-height: 520px;
+        padding: 50px 7%;
+    }
+    .hero h1 { font-size: 62px; }
+    .hero h2 { font-size: 18px; }
+    .menu { padding: 65px 7%; }
+    .section-heading h2 { font-size: 36px; }
+    .menu-grid { grid-template-columns: 1fr; }
+    .menu-title h3 { font-size: 24px; }
+    .food-banner { margin: 0 5%; }
+}
+</style>
+</head>
+
+<body>
+<nav class="premium-nav">
+
+    <a href="#" class="brand-logo">
+        <img src="Logo.png" alt="Nivaala Logo">
+    </a>
+
+    <div class="nav-center">
+        <a href="#">HOME</a>
+        <a href="#menu">OUR MENU</a>
+        <a href="Our Story.html">OUR STORY</a>
+        <a href="#timing">TIMINGS</a>
+    </div>
+
+    <a href="#menu" class="nav-cta">
+        EXPLORE MENU
+        <span>↗</span>
+    </a>
+
+</nav>
+<section class="hero">
+    <div class="hero-content">
+        <div class="eyebrow">FRESH • HOMEMADE • PURE VEGETARIAN</div>
+        <h1>NIVAALA</h1>
+        <h2>Kuch Garma-Garam Ho Jaaye!</h2>
+        <p>
+            From Mom's kitchen to your plate.
+            Enjoy freshly prepared, delicious parathas
+            made with love, warmth and authentic Indian flavours.
+        </p>
+        <a href="#menu" class="hero-button">EXPLORE OUR MENU ↓</a>
+    </div>
+</section>
+
+<div class="strip">
+    A LITTLE BIT OF LOVE • A LOT OF HOMEMADE GOODNESS
+</div>
+
+<section class="menu" id="menu">
+
+    <div class="section-heading reveal">
+        <small>MADE WITH LOVE</small>
+        <h2>Our Delicious Menu</h2>
+        <p>Freshly prepared. Full of flavour. Straight from Mom's kitchen.</p>
+    </div>
+
+    <div class="menu-section reveal">
+        <div class="menu-title">
+            <h3>Classic Paratha</h3>
+            <div class="line"></div>
+        </div>
+
+        <div class="menu-grid">
+            <div class="menu-item"><h4>Plain Tawa Paratha</h4><span class="price">₹25</span></div>
+            <div class="menu-item"><h4>Aloo Paratha</h4><span class="price">₹35</span></div>
+            <div class="menu-item"><h4>Onion Paratha</h4><span class="price">₹35</span></div>
+            <div class="menu-item"><h4>Aloo Pyaz Paratha</h4><span class="price">₹49</span></div>
+            <div class="menu-item"><h4>Gobhi Paratha</h4><span class="price">₹55</span></div>
+            <div class="menu-item"><h4>Ajwain Paratha</h4><span class="price">₹30</span></div>
+        </div>
+    </div>
+
+    <div class="menu-section reveal">
+        <div class="menu-title">
+            <h3>Special Paratha</h3>
+            <div class="line"></div>
+        </div>
+
+        <div class="menu-grid">
+            <div class="menu-item"><h4>Lachha Paratha</h4><span class="price">₹49</span></div>
+            <div class="menu-item"><h4>Mix Veg Paratha</h4><span class="price">₹59</span></div>
+            <div class="menu-item"><h4>Paneer Paratha</h4><span class="price">₹79</span></div>
+            <div class="menu-item"><h4>Cheese Paratha</h4><span class="price">₹79</span></div>
+        </div>
+    </div>
+
+    <div class="menu-section reveal">
+        <div class="menu-title">
+            <h3>Combos</h3>
+            <div class="line"></div>
+        </div>
+
+        <div class="menu-grid">
+            <div class="menu-item"><h4>2 Aloo Parathas + Pickle</h4><span class="price">₹75</span></div>
+            <div class="menu-item"><h4>2 Aloo Parathas + Curd + Pickle</h4><span class="price">₹99</span></div>
+            <div class="menu-item"><h4>2 Aloo Pyaz Parathas + Curd + Pickle</h4><span class="price">₹109</span></div>
+            <div class="menu-item"><h4>2 Gobhi Parathas + Curd</h4><span class="price">₹119</span></div>
+            <div class="menu-item"><h4>2 Paneer Parathas + Curd</h4><span class="price">₹159</span></div>
+            <div class="menu-item"><h4>1 Aloo + 1 Paneer Paratha + Curd</h4><span class="price">₹129</span></div>
+        </div>
+    </div>
+
+    <div class="menu-section reveal">
+        <div class="menu-title">
+            <h3>Breads</h3>
+            <div class="line"></div>
+        </div>
+
+        <div class="menu-grid">
+            <div class="menu-item"><h4>Tawa Roti</h4><span class="price">₹10</span></div>
+            <div class="menu-item"><h4>Tawa Butter Roti</h4><span class="price">₹15</span></div>
+        </div>
+    </div>
+
+</section>
+
+<section class="food-banner reveal">
+    <div>
+        <h2>Ghar Jaisa Swaad,<br>Har Nivaale Mein!</h2>
+        <p>FRESHLY MADE • SERVED WITH LOVE</p>
+    </div>
+</section>
+
+<section class="timing reveal">
+    <h2>We're Getting Ready!</h2>
+    <p>Your favourite homemade parathas are coming to Zomato.</p>
+    <div class="time-box">OPEN DAILY | 10 AM – 6 PM</div>
+</section>
+
+<footer>
+<img class="footer-logo"
+     src="Logo.png"
+     alt="Nivaala — Made by Mom">
+    <div class="footer-tagline">Kuch Garma-Garam Ho Jaaye!</div>
+    <p>Fresh • Homemade • Pure Vegetarian</p>
+    <div class="copyright">© 2026 NIVAALA. All Rights Reserved.</div>
+    <div class="location">Address: Alpha II ,Greater Noida, Uttar Pradesh</div>
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting) {
+            entry.target.classList.add('active');
+        }
+    });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal').forEach(element => {
+    observer.observe(element);
+});
+</script>
+
+</body>
+</html>

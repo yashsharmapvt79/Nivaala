@@ -1,0 +1,1070 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Story | NIVAALA – Made By Mom</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --green: #063b2d;
+    --deep: #03291f;
+    --gold: #d9ad63;
+    --cream: #fff8eb;
+    --brown: #40281c;
+    --muted: #9b8a75;
+}
+
+body {
+    background: var(--cream);
+    color: var(--brown);
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+
+nav {
+    height: 95px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--green);
+    border-bottom: 1px solid rgba(217,173,99,.4);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo img {
+    width: 76px;
+    height: 76px;
+    object-fit: contain;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: #f8edda;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-button {
+    border: 1px solid var(--gold);
+    padding: 12px 22px;
+    color: var(--gold);
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.nav-button:hover {
+    background: var(--gold);
+    color: var(--green);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 660px;
+    background:
+    linear-gradient(90deg,
+    rgba(3,25,18,.88),
+    rgba(3,25,18,.35)),
+    url("https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=2000&q=85")
+    center/cover;
+
+    display: flex;
+    align-items: center;
+    padding: 90px 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 680px;
+    animation: reveal 1.2s ease;
+}
+
+.eyebrow {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(65px, 9vw, 115px);
+    line-height: 1.05;
+    font-weight: 500;
+}
+
+.hero h1 span {
+    color: var(--gold);
+    font-style: italic;
+}
+
+.hero h2 {
+    margin-top: 25px;
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 400;
+    color: #f7e4c2;
+}
+
+.hero p {
+    margin-top: 22px;
+    line-height: 2;
+    font-size: 14px;
+    max-width: 490px;
+    color: #eee1d0;
+}
+
+.hero-button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 16px 30px;
+    background: var(--gold);
+    color: var(--deep);
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.hero-button:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+/* GOLD STRIP */
+
+.gold-strip {
+    background: var(--green);
+    color: var(--gold);
+    text-align: center;
+    padding: 20px;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+/* STORY SECTION */
+
+.story {
+    padding: 110px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 90px;
+    align-items: center;
+}
+
+.story-image {
+    position: relative;
+}
+
+.story-image img {
+    width: 100%;
+    height: 570px;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+.image-caption {
+    position: absolute;
+    bottom: -25px;
+    right: -25px;
+    background: var(--green);
+    color: var(--gold);
+    padding: 25px 30px;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-style: italic;
+}
+
+.section-label {
+    color: #a47c3e;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.story-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 57px);
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 22px 0;
+}
+
+.story-text h2 span {
+    color: #a47c3e;
+    font-style: italic;
+}
+
+.story-text p {
+    font-size: 13px;
+    color: #796b5d;
+    line-height: 2.2;
+    margin-bottom: 20px;
+}
+
+/* QUOTE */
+
+.quote-section {
+    background: var(--green);
+    padding: 105px 15%;
+    text-align: center;
+    color: var(--cream);
+}
+
+.quote-mark {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 90px;
+    line-height: .8;
+}
+
+.quote-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 5vw, 52px);
+    font-weight: 400;
+    line-height: 1.5;
+    margin: 25px 0;
+}
+
+.quote-section h2 span {
+    color: var(--gold);
+    font-style: italic;
+}
+
+.quote-section p {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: var(--gold);
+}
+
+/* OUR VALUES */
+
+.values {
+    padding: 105px 9%;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 49px;
+    margin-top: 15px;
+    font-weight: 500;
+}
+
+.heading p {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 12px;
+}
+
+.value-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.value-card {
+    padding: 45px 30px;
+    text-align: center;
+    background: #fffdf7;
+    border: 1px solid #eadbc0;
+    transition: .4s;
+}
+
+.value-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(51,35,20,.08);
+}
+
+.value-icon {
+    font-size: 35px;
+    margin-bottom: 22px;
+}
+
+.value-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: var(--green);
+    margin-bottom: 15px;
+}
+
+.value-card p {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 2;
+}
+
+/* EXPERIENCE */
+
+.experience {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #eee1ca;
+}
+
+.experience-image img {
+    width: 100%;
+    height: 510px;
+    object-fit: cover;
+    display: block;
+}
+
+.experience-content {
+    padding: 75px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.experience-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    line-height: 1.2;
+    font-weight: 500;
+    margin: 20px 0;
+}
+
+.experience-content p {
+    font-size: 13px;
+    line-height: 2.2;
+    color: #796b5d;
+}
+
+/* FINAL CTA */
+
+.final-section {
+    background:
+    linear-gradient(rgba(3,35,25,.88),rgba(3,35,25,.88)),
+    url("https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+
+    padding: 120px 20px;
+    text-align: center;
+    color: white;
+}
+
+.final-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 6vw, 70px);
+    font-weight: 400;
+}
+
+.final-section h2 span {
+    color: var(--gold);
+    font-style: italic;
+}
+
+.final-section p {
+    margin-top: 20px;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #e9d7bc;
+}
+
+.final-section a {
+    display: inline-block;
+    margin-top: 35px;
+    background: var(--gold);
+    color: var(--green);
+    padding: 16px 35px;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--deep);
+    color: var(--cream);
+    text-align: center;
+    padding: 55px 20px;
+    border-top: 1px solid rgba(217,173,99,.4);
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    font-size: 42px;
+    letter-spacing: 5px;
+}
+
+footer p {
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 12px;
+    color: #d6c8b4;
+}
+
+.footer-line {
+    width: 55px;
+    height: 1px;
+    background: var(--gold);
+    margin: 25px auto;
+}
+
+.copyright {
+    font-size: 10px;
+    opacity: .6;
+    margin-top: 30px;
+}
+
+/* ANIMATION */
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: .9s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width: 800px) {
+
+    nav {
+        padding: 0 5%;
+        height: 80px;
+    }
+
+    .logo img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 8px;
+        letter-spacing: .5px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .story {
+        grid-template-columns: 1fr;
+        gap: 60px;
+        padding: 75px 8%;
+    }
+
+    .story-image img {
+        height: 420px;
+    }
+
+    .image-caption {
+        right: 0;
+    }
+
+    .value-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .experience {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-image img {
+        height: 350px;
+    }
+
+    .experience-content {
+        padding: 65px 9%;
+    }
+
+    .quote-section {
+        padding: 80px 8%;
+    }
+
+    .heading h2 {
+        font-size: 38px;
+    }
+}
+
+/* =====================================
+   NIVAALA — OUR STORY SECTION
+   Premium Editorial Design
+===================================== */
+
+.story-section {
+    position: relative;
+    padding: 110px 7%;
+    background: #f8f5ef;
+    overflow: hidden;
+}
+
+.story-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 85px;
+}
+
+/* IMAGE */
+
+.story-image {
+    position: relative;
+    width: 100%;
+    height: 650px;
+    overflow: hidden;
+    background: #e8dfd1;
+}
+
+.story-image::before {
+    content: "";
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    right: 18px;
+    bottom: 18px;
+    border: 1px solid rgba(255,255,255,0.55);
+    z-index: 2;
+    pointer-events: none;
+}
+
+.story-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 1s ease;
+}
+
+.story-image:hover img {
+    transform: scale(1.045);
+}
+
+/* CONTENT */
+
+.story-content {
+    max-width: 540px;
+}
+
+.section-tag {
+    display: inline-block;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    color: #a77b43;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+}
+
+.story-content h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(36px, 4vw, 54px);
+    line-height: 1.16;
+    font-weight: 400;
+    color: #29251f;
+    margin: 0 0 32px;
+    letter-spacing: -1.5px;
+}
+
+.story-content p {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.95;
+    color: #716b61;
+    margin-bottom: 19px;
+    font-weight: 400;
+}
+
+.story-content p strong {
+    color: #393127;
+    font-weight: 600;
+}
+
+/* FOUNDER SIGNATURE */
+
+.story-signature {
+    margin-top: 38px;
+    padding-top: 25px;
+    border-top: 1px solid #ded5c7;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.story-signature span {
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-style: italic;
+    color: #968875;
+    margin-bottom: 7px;
+}
+
+.story-signature strong {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 400;
+    color: #9b7040;
+    letter-spacing: 0.5px;
+}
+
+.story-signature small {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #92897d;
+    margin-top: 8px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .story-section {
+        padding: 80px 6%;
+    }
+
+    .story-container {
+        gap: 45px;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .story-image {
+        height: 550px;
+    }
+
+    .story-content h2 {
+        font-size: 38px;
+    }
+
+    .story-content p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 650px) {
+    .story-section {
+        padding: 65px 7%;
+    }
+
+    .story-container {
+        grid-template-columns: 1fr;
+        gap: 38px;
+    }
+
+    .story-image {
+        height: 420px;
+    }
+
+    .story-content {
+        max-width: 100%;
+    }
+
+    .section-tag {
+        font-size: 10px;
+        letter-spacing: 3px;
+        margin-bottom: 20px;
+    }
+
+    .story-content h2 {
+        font-size: 37px;
+        line-height: 1.2;
+        margin-bottom: 24px;
+    }
+
+    .story-content p {
+        font-size: 14px;
+        line-height: 1.85;
+    }
+
+    .story-signature {
+        margin-top: 28px;
+    }
+}
+
+@media(max-width: 480px) {
+    .nav-links a:nth-child(3) {
+        display: none;
+    }
+
+    .hero {
+        min-height: 570px;
+        padding: 65px 7%;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .story-text h2 {
+        font-size: 40px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+
+    <a class="logo" href="index.html">
+        <img src="Logo.png" alt="NIVAALA Logo">
+    </a>
+
+    <div class="nav-links">
+        <a href="Main.html">HOME</a>
+        <a href="Main.html#menu">MENU</a>
+    </div>
+
+    <a href="index.html#menu" class="nav-button">
+        EXPLORE MENU ↗
+    </a>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="eyebrow">
+            THE HEART BEHIND EVERY BITE
+        </div>
+
+        <h1>
+            Every Bite,<br>
+            A Little <span>Love.</span>
+        </h1>
+
+        <h2>Some flavours feel like home.</h2>
+
+        <p>
+            At NIVAALA, we believe food is more than something
+            we eat. It is a feeling, a memory, and a beautiful
+            connection to the warmth of home.
+        </p>
+
+        <a href="#story" class="hero-button">
+            DISCOVER OUR STORY ↓
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- STRIP -->
+
+<div class="gold-strip">
+    MADE WITH LOVE • INSPIRED BY HOME • SERVED WITH WARMTH
+</div>
+
+
+<!-- OUR STORY -->
+
+<section class="story-section" id="our-story">
+    <div class="story-container">
+
+        <div class="story-image">
+            <img src="Story.webp" alt="A warm, homemade Indian meal">
+        </div>
+
+        <div class="story-content">
+            <span class="section-tag">THE STORY BEHIND NIVAALA</span>
+
+            <h2>Started With A Simple Thought. 
+                Made With A Mother's Heart.</h2>
+
+            <p>
+                NIVAALA began with a simple thought by <strong>Santosh Sharma</strong>:
+                no one should have to miss the taste of home just because
+                they are away from it.
+            </p>
+
+            <p>
+                What started as a cloud kitchen was built around a feeling
+                we all understand — the comfort of a freshly made meal,
+                the warmth of a mother's kitchen, and the happiness of
+                eating something that feels familiar.
+            </p>
+
+            <p>
+                Santosh wanted to offer something different from the usual
+                packaged snacks and palm-oil-heavy alternatives. Food that
+                felt authentic, tasted homemade, and was made to be
+                enjoyed without burning a hole in your pocket.
+            </p>
+
+            <p>
+                Because good food shouldn't be a luxury. It should be
+                honest, satisfying, affordable, and full of flavour.
+            </p>
+
+            <p>
+                At NIVAALA, every bite carries that original thought:
+                bringing people closer to home, one wholesome meal at a time.
+            </p>
+
+            <div class="story-signature">
+                <span>With warmth,</span>
+                <strong>Santosh Sharma</strong>
+                <small>Founder, NIVAALA</small>
+                <img src="signature.png" alt="Santosh Sharma's signature" style="margin-top:10px;width:120px;">
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- BRAND QUOTE -->
+
+<section class="quote-section fade-in">
+
+    <div class="quote-mark">“</div>
+
+    <h2>
+        A mother's love has<br>
+        a flavour of its <span>own.</span>
+    </h2>
+
+    <p>THAT'S THE FEELING WE CALL NIVAALA.</p>
+
+</section>
+
+
+<!-- OUR PHILOSOPHY -->
+
+<section class="values fade-in">
+
+    <div class="heading">
+
+        <div class="section-label">
+            WHAT WE BELIEVE
+        </div>
+
+        <h2>Our Philosophy</h2>
+
+        <p>
+            Three simple things that make every NIVAALA experience special.
+        </p>
+
+    </div>
+
+
+    <div class="value-grid">
+
+        <div class="value-card">
+
+            <div class="value-icon">♡</div>
+
+            <h3>Made With Love</h3>
+
+            <p>
+                Inspired by the warmth of a mother's kitchen
+                and the happiness of sharing a homemade meal.
+            </p>
+
+        </div>
+
+
+        <div class="value-card">
+
+            <div class="value-icon">✧</div>
+
+            <h3>Fresh & Honest</h3>
+
+            <p>
+                We celebrate fresh preparation, familiar
+                ingredients and the goodness of vegetarian food.
+            </p>
+
+        </div>
+
+
+        <div class="value-card">
+
+            <div class="value-icon">❀</div>
+
+            <h3>Rooted In Tradition</h3>
+
+            <p>
+                Bringing the comfort of traditional Indian
+                flavours into every delicious bite.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EXPERIENCE -->
+
+<section class="experience fade-in">
+
+    <div class="experience-image">
+
+        <img
+        src="Food Banner 2.png"
+        alt="Indian food served on a table">
+
+    </div>
+
+
+    <div class="experience-content">
+
+        <div class="section-label">
+            MORE THAN JUST FOOD
+        </div>
+
+        <h2>
+            A Taste That<br>
+            Feels Like <span style="color:#a47c3e;font-style:italic;">Home.</span>
+        </h2>
+
+        <p>
+            From the first bite to the last, we want every
+            NIVAALA meal to remind you of something special.
+
+            A family lunch. A familiar kitchen. A mother's
+            cooking. Or simply the happiness of enjoying
+            something delicious.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- CLOSING -->
+
+<section class="final-section fade-in">
+
+    <div class="section-label" style="color:#d9ad63;">
+        COME BE A PART OF OUR STORY
+    </div>
+
+    <h2>
+        Kuch Garma-Garam<br>
+        <span>Ho Jaaye!</span>
+    </h2>
+
+    <p>
+        FRESHLY MADE • SERVED WITH LOVE • ALWAYS HOMELY
+    </p>
+
+    <a href="Main.html#menu" class="hero-button">
+        EXPLORE OUR MENU ↗
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>NIVAALA</h2>
+
+    <p>MADE BY MOM</p>
+
+    <div class="footer-line"></div>
+
+    <p>
+        FRESH • HOMEMADE • PURE VEGETARIAN
+    </p>
+
+    <p class="copyright">
+        © 2026 NIVAALA. ALL RIGHTS RESERVED.
+    </p>
+
+</footer>
+
+
+<!-- SCROLL ANIMATION -->
+
+<script>
+
+const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if(entry.isIntersecting) {
+
+            entry.target.classList.add('visible');
+
+        }
+
+    });
+
+}, {
+    threshold: 0.15
+});
+
+document.querySelectorAll('.fade-in').forEach(element => {
+    observer.observe(element);
+});
+
+</script>
+
+</body>
+</html>
